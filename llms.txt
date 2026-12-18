@@ -15,3 +15,9 @@
 - 3D Nether Portal: https://acfun233333-boop.github.io/minecraft-nether-portal-calculator/
 - Pixel Circle & Dome: https://acfun233333-boop.github.io/minecraft-circle-generator/
 - Simplified Chinese (简体中文): https://acfun233333-boop.github.io/minecraft-xp-calculator/zh/
+- How Many Bottles o' Enchanting for Level 30 in Minecraft? (Exact Chart): https://acfun233333-boop.github.io/minecraft-xp-calculator/bottles-of-enchanting-to-level-30.html
+- How Many Endermen & Blazes to Reach Level 30 in Minecraft 1.21?: https://acfun233333-boop.github.io/minecraft-xp-calculator/endermen-kills-to-level-30.html
+- Minecraft Mending Repair XP Chart — Netherite Pickaxe, Elytra & Mace: https://acfun233333-boop.github.io/minecraft-xp-calculator/netherite-pickaxe-mending-xp.html
+- Minecraft XP Level Table (Level 0 to 100 Exact Total & Delta XP): https://acfun233333-boop.github.io/minecraft-xp-calculator/minecraft-xp-level-0-to-100-table.html
+- Minecraft Furnace Smelting XP Chart — Cactus, Kelp & Ore to Level 30: https://acfun233333-boop.github.io/minecraft-xp-calculator/smelting-xp-farm-calculator.html
+- Minecraft Level 30 vs Level 60 Enchanting Cost — Save 72% XP!: https://acfun233333-boop.github.io/minecraft-xp-calculator/level-27-to-30-enchanting-trick.html
