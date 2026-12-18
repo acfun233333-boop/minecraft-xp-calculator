@@ -1,0 +1,16 @@
+# Minecraft 1.21+ XP Level, Mob Kills & Mending Repair Calculator
+> Free zero-login Minecraft Java & Bedrock 1.21+ experience points calculator, Mending durability repair planner, and Level 30 enchanting XP saver in EN, JA, ES, and PT.
+
+## Live URLs
+- English: https://acfun233333-boop.github.io/minecraft-xp-calculator/ | Japanese: https://acfun233333-boop.github.io/minecraft-xp-calculator/ja/ | Spanish: https://acfun233333-boop.github.io/minecraft-xp-calculator/es/ | Portuguese: https://acfun233333-boop.github.io/minecraft-xp-calculator/pt/
+
+## Verified Minecraft 1.21+ XP Math
+- Level 0 -> 30 = 1,395 XP (279 Endermen, 140 Blazes, ~200 Bottles o' Enchanting).
+- Level 27 -> 30 = 306 XP (62 Endermen, ~44 Bottles o' Enchanting).
+- Level 0 -> 39 (Anvil cap) = 2,727 XP. Level 0 -> 50 = 5,345 XP.
+- Mending = 2 durability per 1 XP orb (Netherite Pickaxe 2,031 dur = 1,016 XP; Elytra 432 dur = 216 XP; 1.21 Mace 500 dur = 250 XP).
+
+## Companion Minecraft Tools
+- Anvil & Mace Order: https://acfun233333-boop.github.io/minecraft-anvil-order/
+- 3D Nether Portal: https://acfun233333-boop.github.io/minecraft-nether-portal-calculator/
+- Pixel Circle & Dome: https://acfun233333-boop.github.io/minecraft-circle-generator/
