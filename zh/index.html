@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google-site-verification" content="45A016v5JulVTiAPfw8WV8_ZdAjnf3reCNEuqM2Y7FA">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F8TZXJ3XPX"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-F8TZXJ3XPX');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的世界 1.21+ 经验值与经验修补（Mending）计算器 — 0到30级</title>
+  <meta name="description" content="免费我的世界（Minecraft）Java版/基岩版 1.21+ 经验等级、刷怪塔击杀数与经验修补（Mending）计算器。精确计算 0→30 级（1,395 XP）、27→30 级（306 XP）、末影人/烈焰人击杀数与附魔之瓶数量。">
+  <meta name="keywords" content="我的世界 经验值计算器, minecraft 0到30级需要多少经验, 经验修补 mending 经验计算, 附魔之瓶 30级需要多少瓶">
+  <link rel="canonical" href="https://acfun233333-boop.github.io/minecraft-xp-calculator/zh/">
+  <link rel="alternate" hreflang="en" href="https://acfun233333-boop.github.io/minecraft-xp-calculator/">
+  <link rel="alternate" hreflang="ja" href="https://acfun233333-boop.github.io/minecraft-xp-calculator/ja/">
+  <link rel="alternate" hreflang="zh-CN" href="https://acfun233333-boop.github.io/minecraft-xp-calculator/zh/">
+  <link rel="alternate" hreflang="es" href="https://acfun233333-boop.github.io/minecraft-xp-calculator/es/">
+  <link rel="alternate" hreflang="pt" href="https://acfun233333-boop.github.io/minecraft-xp-calculator/pt/">
+  <link rel="alternate" hreflang="x-default" href="https://acfun233333-boop.github.io/minecraft-xp-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="我的世界 1.21+ 经验值与经验修补（Mending）计算器">
+  <meta property="og:description" content="0→30 级 1,395 XP、27→30 级 306 XP、刷怪数量、经验瓶与 Mending 耐久修补一键计算。">
+  <meta property="og:url" content="https://acfun233333-boop.github.io/minecraft-xp-calculator/zh/">
+  <meta property="og:image" content="https://acfun233333-boop.github.io/minecraft-xp-calculator/assets/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"我的世界 1.21+ 经验值与经验修补计算器","inLanguage":"zh-CN","url":"https://acfun233333-boop.github.io/minecraft-xp-calculator/zh/","applicationCategory":"UtilitiesApplication","operatingSystem":"Web Browser","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},"description":"免费 Minecraft 1.21+ 经验点数、刷怪塔击杀数、附魔之瓶与 Mending 耐久修补计算器。"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"我的世界从 0 级升到 30 级需要多少经验？","acceptedAnswer":{"@type":"Answer","text":"从 0 级升到 30 级精确需要 1,395 点经验（约 279 只末影人、140 只烈焰人/守卫者或 200 瓶附魔之瓶）；而从 27 级回到 30 级仅需 306 点经验（62 只末影人）。"}},{"@type":"Question","name":"经验修补（Mending）每点经验回复多少耐久？","acceptedAnswer":{"@type":"Answer","text":"每吸收 1 点经验回复 2 点耐久。修满一把空耐久下界合金镐（2,031 耐久）需 1,016 XP，修满一对鞘翅（432 耐久）仅需 216 XP（约 31 瓶附魔之瓶）。"}}]}]}</script>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="index.html"><img src="../assets/favicon.svg" alt="经验值计算器" width="26" height="26"><span>我的世界经验 &amp; 修补</span><span class="brand-badge">中文 · 1.21+</span></a>
+      <nav class="nav">
+        <a href="../index.html">EN</a><a href="../ja/index.html">日本語</a><a href="index.html" class="active">中文</a><a href="../es/index.html">ES</a><a href="../pt/index.html">PT</a>
+        <a href="../level-0-to-30-xp-chart.html">0–30经验表(EN)</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero-card">
+      <div class="hero-head">
+        <div>
+          <h1>我的世界 1.21+ 经验等级、刷怪数与经验修补（Mending）计算器</h1>
+          <p class="bluf"><strong>套用 Java 版与基岩版 1.21+ 官方分段经验公式：一键计算任意两级间所需经验点数（0→30 级 = 1,395 XP、27→30 级 = 306 XP）、末影人/烈焰人/石英矿/附魔之瓶数量，以及下界合金装备、鞘翅与 1.21 重锤的经验修补用量。</strong></p>
+        </div>
+        <div class="mode-tabs" role="tablist">
+          <button type="button" class="mode-tab active" data-mode="levels">🟢 等级间经验</button>
+          <button type="button" class="mode-tab" data-mode="mending">🔧 经验修补</button>
+          <button type="button" class="mode-tab" data-mode="saver">⚡ 30级省经验对比</button>
+        </div>
+      </div>
+
+      <div class="preset-row">
+        <span class="preset-label">常用快捷档：</span>
+        <button type="button" class="preset-btn" data-lvl="0,30">0 → 30 级 (1,395 XP)</button>
+        <button type="button" class="preset-btn" data-lvl="27,30">27 → 30 级 (306 XP)</button>
+        <button type="button" class="preset-btn" data-lvl="0,39">0 → 39 铁砧上限 (2,727 XP)</button>
+        <button type="button" class="preset-btn" data-lvl="0,50">0 → 50 级 (5,345 XP)</button>
+        <button type="button" class="preset-btn" data-lvl="0,100">0 → 100 级 (30,970 XP)</button>
+      </div>
+
+      <div id="panelLevels" class="calc-grid">
+        <div class="panel">
+          <h2>1. 当前等级与目标等级</h2>
+          <div class="pair">
+            <div class="field"><label for="inCur">当前等级</label><input id="inCur" class="input" type="number" min="0" max="500" value="0"></div>
+            <div class="field"><label for="inTgt">目标等级</label><input id="inTgt" class="input" type="number" min="0" max="500" value="30"></div>
+          </div>
+          <p style="font-size:0.86rem;color:var(--muted);margin:6px 0 0">官方分段公式：0–16 级 <code>L²+6L</code>，17–31 级 <code>2.5L²-40.5L+360</code>，32+ 级 <code>4.5L²-162.5L+2220</code>。</p>
+        </div>
+        <div class="panel">
+          <h2>2. 精确经验值与刷怪/道具数量</h2>
+          <div class="value-banner">
+            <div class="value-kicker">所需经验点数总计</div>
+            <div class="value-main" id="resMain">1,395 XP</div>
+            <div class="value-sub" id="resSub">0 级 (0 XP) → 30 级 (1,395 XP)</div>
+          </div>
+          <div class="stat-grid">
+            <div class="stat-box"><div class="s-lbl">末影人 / 僵尸 (5 XP)</div><div class="s-val ok" id="statEnder">279 只</div></div>
+            <div class="stat-box"><div class="s-lbl">烈焰人 / 守卫者 (10 XP)</div><div class="s-val ok" id="statBlaze">140 只</div></div>
+            <div class="stat-box"><div class="s-lbl">附魔之瓶 (~7 XP/瓶)</div><div class="s-val gold" id="statBottles">200 瓶 (4 组)</div></div>
+            <div class="stat-box"><div class="s-lbl">下界石英矿 (~3.5 XP)</div><div class="s-val" id="statQuartz">399 矿</div></div>
+            <div class="stat-box"><div class="s-lbl">幽匿催发体 (5 XP)</div><div class="s-val" id="statSculk">279 块</div></div>
+            <div class="stat-box"><div class="s-lbl">村民交易 (~4.5 XP)</div><div class="s-val" id="statTrades">310 次</div></div>
+          </div>
+          <div class="action-row">
+            <button type="button" class="btn-primary" id="copyBtn">📋 复制结果</button>
+            <button type="button" class="btn-secondary" id="shareBtn">🔗 分享链接</button>
+          </div>
+          <div class="toast" id="toast" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <div id="panelMending" class="calc-grid hidden">
+        <div class="panel">
+          <h2>1. 选择装备与剩余耐久</h2>
+          <div class="field">
+            <label for="gearSel">装备类型</label>
+            <select id="gearSel" class="select">
+              <option value="netherite_pick">下界合金镐 / 剑 / 斧（2,031 耐久）</option>
+              <option value="diamond_pick">钻石镐 / 剑 / 斧（1,561 耐久）</option>
+              <option value="elytra">鞘翅 Elytra（432 耐久）</option>
+              <option value="mace">1.21 重锤 Mace（500 耐久）</option>
+              <option value="netherite_chest">下界合金胸甲（592 耐久）</option>
+              <option value="netherite_legs">下界合金护腿（555 耐久）</option>
+              <option value="netherite_boots">下界合金靴子（481 耐久）</option>
+              <option value="netherite_helm">下界合金头盔（407 耐久）</option>
+              <option value="trident">三叉戟（250 耐久）</option>
+              <option value="bow">弓 / 钓鱼竿（384 耐久）</option>
+            </select>
+          </div>
+          <div class="field"><label for="durPct">当前剩余耐久百分比 (%)</label><input id="durPct" class="input" type="number" min="0" max="99" value="10"></div>
+        </div>
+        <div class="panel">
+          <h2>2. 修满至 100% 所需经验（1 XP = 2 耐久）</h2>
+          <div class="value-banner">
+            <div class="value-kicker">经验修补所需 XP</div>
+            <div class="value-main" id="mendMain">914 XP</div>
+            <div class="value-sub" id="mendSub">需恢复耐久度</div>
+          </div>
+          <div class="stat-grid">
+            <div class="stat-box"><div class="s-lbl">附魔之瓶</div><div class="s-val gold" id="mendBottles">131 瓶</div></div>
+            <div class="stat-box"><div class="s-lbl">末影人击杀</div><div class="s-val ok" id="mendEnder">183 只末影人</div></div>
+            <div class="stat-box"><div class="s-lbl">烈焰人 / 守卫者</div><div class="s-val ok" id="mendBlaze">92 只烈焰人</div></div>
+            <div class="stat-box"><div class="s-lbl">下界石英矿</div><div class="s-val" id="mendQuartz">262 下界石英</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="panelSaver" class="calc-grid hidden">
+        <div class="panel">
+          <h2>为什么一定要卡在 30 级附魔？</h2>
+          <div class="field"><label for="saverLvl">输入你当前的等级（30–200）</label><input id="saverLvl" class="input" type="number" min="30" max="200" value="60"></div>
+          <p style="font-size:0.86rem;color:var(--muted)">满级附魔台固定扣 <strong>3 个等级</strong>，而不是固定经验值——等级越高，同样扣 3 级白白浪费的 XP 越多！</p>
+        </div>
+        <div class="panel">
+          <h2>高等级附魔白白浪费的经验</h2>
+          <div class="value-banner">
+            <div class="value-kicker">同样扣 3 级的真实 XP 消耗对比</div>
+            <div class="value-main" id="saverMain">1,092 XP vs 306 XP</div>
+            <div class="value-sub" id="saverSub">高等级附魔多刷 3.5 倍怪！</div>
+          </div>
+          <div class="stat-grid">
+            <div class="stat-box"><div class="s-lbl">白白多刷末影人</div><div class="s-val gold" id="saverExtraEnder">多刷 +158 只</div></div>
+            <div class="stat-box"><div class="s-lbl">白白多耗附魔之瓶</div><div class="s-val" id="saverExtraBottles">多耗 +113 瓶</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ad-wrap" aria-label="Advertisement">
+      <div id="container-1bdbbdad6a2acc6546c24332c0c0223d"></div>
+      <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/1bdbbdad6a2acc6546c24332c0c0223d"></script>
+    </div>
+
+    <section class="card">
+      <h2>🎮 我的世界 4 站中文工具集群</h2>
+      <div class="guide-grid">
+        <a class="guide-link" href="https://acfun233333-boop.github.io/minecraft-anvil-order/zh/"><strong>⚒️ 我的世界 1.21+ 铁砧附魔计算器</strong><span>最优二叉树附魔顺序，告别「过于昂贵！」。</span></a>
+        <a class="guide-link" href="https://acfun233333-boop.github.io/minecraft-nether-portal-calculator/zh/"><strong>🟣 我的世界 3D 下界传送门计算器</strong><span>8:1 坐标、串链调试与青冰高速计算。</span></a>
+        <a class="guide-link" href="https://acfun233333-boop.github.io/minecraft-circle-generator/zh/"><strong>⭕ 我的世界像素圆与 3D 穹顶生成器</strong><span>3×3–151×151 蓝图、分层透视与 PNG/SVG 导出。</span></a>
+        <a class="guide-link" href="https://acfun233333-boop.github.io/robux-tax-calculator/zh/"><strong>💵 Robux 30% 税率与 2026 DevEx</strong><span>30% 手续费、PLS DONATE 40% 与美元/人民币换算。</span></a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div>&copy; 2026 我的世界经验值与经验修补计算器。</div>
+        <div><a href="../index.html">EN</a> · <a href="../ja/index.html">日本語</a> · <a href="index.html">中文</a> · <a href="../es/index.html">ES</a> · <a href="../pt/index.html">PT</a> · <a href="../privacy.html">Privacy</a></div>
+      </div>
+    </footer>
+  </main>
+  <script src="../app.js"></script>
+</body>
+</html>
