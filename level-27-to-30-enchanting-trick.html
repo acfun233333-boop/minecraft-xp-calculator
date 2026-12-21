@@ -12,17 +12,6 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Should I stop at Level 30 when grinding an XP farm?", "acceptedAnswer": {"@type": "Answer", "text": "Yes! Whenever you hit Level 30, immediately spend 3 levels at the Enchanting Table to drop to 27, then grind just 306 XP (62 Endermen) back to 30."}}]}</script>
-<style data-matrix-css="1">
-@media (max-width: 760px) {
-  .ad-banner-728 { max-width: 100% !important; overflow-x: auto !important; justify-content: flex-start !important; -webkit-overflow-scrolling: touch; }
-  .ad-banner-728 iframe { flex-shrink: 0; }
-}
-.matrix-family-card { margin: 22px auto 16px; padding: 18px 20px; border-radius: 14px; border: 1px solid rgba(148,163,184,0.28); background: rgba(15,23,42,0.06); }
-.matrix-family-card h2 { margin: 0 0 12px; font-size: 1.05rem; line-height: 1.35; }
-.matrix-family-links { display: flex; flex-wrap: wrap; gap: 10px; }
-.matrix-family-links a { display: inline-flex; align-items: center; padding: 8px 13px; border-radius: 999px; font-size: 0.88rem; font-weight: 600; text-decoration: none; border: 1px solid rgba(148,163,184,0.35); background: rgba(255,255,255,0.08); color: inherit; transition: transform .15s ease, border-color .15s ease; }
-.matrix-family-links a:hover { transform: translateY(-1px); border-color: rgba(56,189,248,0.75); }
-</style>
 </head>
 <body>
   <header class="header"><div class="header-inner">
@@ -44,7 +33,7 @@
     </div>
     <article class="card">
       <h1>Level 30 vs Level 60 Enchanting: How to Save 72%–85% XP</h1>
-      <p class="bluf"><strong>The Enchanting Table always removes 3 levels, NOT fixed XP points.</strong> Enchanting at <strong>Level 30→27 costs only 306 XP</strong>, while enchanting at <strong>Level 60→57 burns 1,098 XP</strong> (3.59× more grinding for the exact same enchantment!).</p>
+      <p class="bluf"><strong>The Enchanting Table always removes 3 levels, NOT fixed XP points.</strong> Enchanting at <strong>Level 30→27 costs only 306 XP</strong>, while enchanting at <strong>Level 60→57 burns 1,092 XP</strong> (3.57× more grinding for the exact same enchantment!).</p>
       <div class="action-row" style="margin:16px 0"><a class="btn-primary" href="index.html">🟢 Open Live Minecraft XP Calculator →</a><a class="btn-secondary" href="https://acfun233333-boop.github.io/minecraft-anvil-order/">⚒️ Check Anvil Enchant Order</a></div>
       <div class="table-wrap"><table><thead><tr><th>Enchant Starting Level</th><th>3-Level Drop</th><th>Exact XP Burned</th><th>Extra Waste vs Lv 30</th><th>Endermen Needed</th></tr></thead><tbody><tr><td>Level 30</td><td>30 → 27</td><td>306 XP</td><td>1.00× cost</td><td>62</td></tr>
 <tr><td>Level 35</td><td>35 → 32</td><td>417 XP</td><td>1.36× cost</td><td>84</td></tr>
@@ -77,52 +66,6 @@
     </section>
     <footer class="footer"><div class="footer-inner"><div>&copy; 2026 Minecraft XP Level &amp; Mending Calculator.</div><div><a href="index.html">Calculator</a> · <a href="zh/index.html">中文</a> · <a href="about.html">About</a> · <a href="privacy.html">Privacy</a></div></div></footer>
   </main>
-<script data-matrix-ga="1">
-(function(){
-  if (window.__matrixGaBound) return;
-  window.__matrixGaBound = true;
-  var siteSlug = (location.pathname.split('/').filter(Boolean)[0]) || 'root';
-  var lastToolTs = 0;
-  function sendEvt(name, params) {
-    try {
-      if (typeof window.gtag === 'function') {
-        window.gtag('event', name, Object.assign({ site_slug: siteSlug }, params || {}));
-      }
-    } catch (e) {}
-  }
-  document.addEventListener('click', function(e) {
-    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
-    if (a) {
-      var href = a.getAttribute('href') || '';
-      if (a.hasAttribute('data-matrix-link') || (href.indexOf('acfun233333-boop.github.io/') !== -1 && href.indexOf('/' + siteSlug + '/') === -1)) {
-        var m = href.match(/github\.io\/([^\/?#]+)/);
-        sendEvt('matrix_cross_click', { target_site: m ? m[1] : href, link_text: (a.textContent || '').trim().slice(0, 60) });
-      }
-      return;
-    }
-    var btn = e.target && e.target.closest ? e.target.closest('button, [role="button"]') : null;
-    if (!btn) return;
-    var label = ((btn.id || '') + ' ' + (btn.textContent || '')).toLowerCase();
-    if (/download|share|copy|png|export|certificate|challenge|导出|下载|分享|复制|证书/.test(label)) {
-      sendEvt('share_or_download', { action_label: (btn.id || btn.textContent || '').trim().slice(0, 60) });
-    } else {
-      var now = Date.now();
-      if (now - lastToolTs > 4000) {
-        lastToolTs = now;
-        sendEvt('tool_use', { action_label: (btn.id || btn.textContent || '').trim().slice(0, 60) });
-      }
-    }
-  }, { passive: true });
-  document.addEventListener('change', function(e) {
-    var el = e.target;
-    if (!el || !/^(INPUT|SELECT|TEXTAREA)$/.test(el.tagName)) return;
-    var now = Date.now();
-    if (now - lastToolTs > 4000) {
-      lastToolTs = now;
-      sendEvt('tool_use', { action_label: (el.id || el.name || el.tagName).slice(0, 60) });
-    }
-  }, { passive: true });
-})();
-</script>
+  <script src="app.js" defer></script>
 </body>
 </html>
